@@ -1,0 +1,49 @@
+{
+ "metricHeaders": [
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "metricValues": [
+    {
+     "value": "1082"
+    }
+   ]
+  }
+ ],
+ "rowCount": 1,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [],
+  "metrics": [
+   {
+    "name": "totalUsers"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_completed",
+      "export_failed"
+     ]
+    }
+   }
+  }
+ }
+}

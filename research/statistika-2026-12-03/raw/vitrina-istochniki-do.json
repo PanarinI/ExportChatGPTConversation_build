@@ -1,0 +1,1126 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "eventName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "(direct)"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "90"
+    },
+    {
+     "value": "66"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "google"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "77"
+    },
+    {
+     "value": "56"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.ru"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "77"
+    },
+    {
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_sidebar"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "72"
+    },
+    {
+     "value": "66"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(direct)"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "69"
+    },
+    {
+     "value": "65"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_sidebar"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "65"
+    },
+    {
+     "value": "65"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "google"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "54"
+    },
+    {
+     "value": "54"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_sidebar"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "42"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "panarini.github.io"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.ru"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "39"
+    },
+    {
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "(direct)"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "27"
+    },
+    {
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "google"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "26"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.ru"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_app_menu"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_app_menu"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "app-launcher"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ya.ru"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_app_menu"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ya.ru"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "naver"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "app-launcher"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "naver"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "app-launcher"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "bing"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "bing"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chrome-remove-extension-dialog"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ya.ru"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.com.tr"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_extensions_menu"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "ext_extensions_menu"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "m.search.naver.com"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "m.search.naver.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "panarini.github.io"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "savechatgpt.com"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "savechatgpt.com"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "savechatgpt.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "bing"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chatgpt.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chatgptexporter.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chrome-app-launcher"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chrome-app-launcher"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chrome-remove-extension-dialog"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "chrome-remove-extension-dialog"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "naver"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "reddit.com"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "reddit.com"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "reddit.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "tw.search.yahoo.com"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "tw.search.yahoo.com"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "tw.search.yahoo.com"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yahoo"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yahoo"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.com.tr"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.kz"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.kz"
+    },
+    {
+     "value": "install"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.kz"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.uz"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.uz"
+    },
+    {
+     "value": "page_view"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 61,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport"
+}

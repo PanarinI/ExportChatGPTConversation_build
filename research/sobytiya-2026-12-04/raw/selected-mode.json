@@ -1,0 +1,182 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "yearMonth"
+  },
+  {
+   "name": "customEvent:mode"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "customEvent:excluded",
+   "type": "TYPE_STANDARD"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "66"
+    },
+    {
+     "value": "33"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "29"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "all"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "11"
+    },
+    {
+     "value": "243"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "all"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "2"
+    },
+    {
+     "value": "388"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "(not set)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "1"
+    },
+    {
+     "value": "0"
+    }
+   ]
+  }
+ ],
+ "rowCount": 5,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles",
+  "dataTruncationReasons": [
+   {
+    "dataTruncationType": "DATA_TRUNCATION_TYPE_PROPERTY",
+    "dataTruncationMessage": "Data in this report is complete only after 2026-10-03. [Learn more](https://support.google.com/analytics/answer/13012015#limits)",
+    "dataTruncationDate": "2026-10-03"
+   }
+  ]
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "yearMonth"
+   },
+   {
+    "name": "customEvent:mode"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   },
+   {
+    "name": "customEvent:excluded"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_selected_used"
+     ]
+    }
+   }
+  }
+ }
+}

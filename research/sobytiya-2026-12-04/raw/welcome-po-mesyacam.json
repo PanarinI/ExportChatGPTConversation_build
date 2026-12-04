@@ -1,0 +1,301 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "yearMonth"
+  },
+  {
+   "name": "eventName"
+  },
+  {
+   "name": "pagePath"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "384"
+    },
+    {
+     "value": "384"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "335"
+    },
+    {
+     "value": "335"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "303"
+    },
+    {
+     "value": "303"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "225"
+    },
+    {
+     "value": "225"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "150"
+    },
+    {
+     "value": "78"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "123"
+    },
+    {
+     "value": "89"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "122"
+    },
+    {
+     "value": "74"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "61"
+    },
+    {
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 11,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "yearMonth"
+   },
+   {
+    "name": "eventName"
+   },
+   {
+    "name": "pagePath"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "first_visit",
+      "wp_export_click"
+     ]
+    }
+   }
+  }
+ }
+}

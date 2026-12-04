@@ -1,0 +1,1435 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "isoYearIsoWeek"
+  },
+  {
+   "name": "eventName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "202632"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "553"
+    },
+    {
+     "value": "80"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202643"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "480"
+    },
+    {
+     "value": "105"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202646"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "401"
+    },
+    {
+     "value": "116"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202647"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "384"
+    },
+    {
+     "value": "124"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202642"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "364"
+    },
+    {
+     "value": "113"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202640"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "356"
+    },
+    {
+     "value": "108"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202641"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "345"
+    },
+    {
+     "value": "95"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202648"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "335"
+    },
+    {
+     "value": "110"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202638"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "293"
+    },
+    {
+     "value": "95"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202644"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "250"
+    },
+    {
+     "value": "110"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202637"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "241"
+    },
+    {
+     "value": "73"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202645"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "234"
+    },
+    {
+     "value": "112"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202633"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "227"
+    },
+    {
+     "value": "68"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202634"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "221"
+    },
+    {
+     "value": "81"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202639"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "188"
+    },
+    {
+     "value": "85"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202649"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "173"
+    },
+    {
+     "value": "57"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202636"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "170"
+    },
+    {
+     "value": "66"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202635"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "168"
+    },
+    {
+     "value": "78"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202631"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "86"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202647"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "50"
+    },
+    {
+     "value": "25"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202642"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "49"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202638"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "44"
+    },
+    {
+     "value": "28"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202642"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202648"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202646"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "33"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202639"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "30"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202647"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "30"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202638"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202641"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "28"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202637"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "27"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202648"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "26"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202636"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "24"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202645"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "24"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202640"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "23"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202633"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202637"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "21"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202641"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202644"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202640"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202643"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202632"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202635"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202642"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202649"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202644"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202636"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202639"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202646"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202644"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202645"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202648"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202634"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202643"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202649"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202646"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202632"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202633"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202633"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202634"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202637"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202647"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202632"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202643"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202645"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202649"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202638"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202635"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202635"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202641"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202631"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202634"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202639"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202631"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202636"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202640"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202631"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 76,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "isoYearIsoWeek"
+   },
+   {
+    "name": "eventName"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_completed",
+      "export_failed",
+      "export_selected_used",
+      "export_partial",
+      "wp_export_click"
+     ]
+    }
+   }
+  }
+ }
+}

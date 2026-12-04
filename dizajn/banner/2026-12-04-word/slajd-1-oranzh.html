@@ -1,0 +1,58 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Скриншот CWS 1 + «Also to Word», оранжевое поле (04.12.2026)</title>
+<!-- 04.12: копия ../2026-12-04-oranzhevyj/slajd-1.html (оригинал не тронут) + четвёртая фишка «Also to Word». Идея автора:
+     «где-нибудь указал бы … и Word тоже», не раздваивая послание — заголовок по-прежнему про PDF.
+     base-1.png берётся из ../2026-12-04-oranzhevyj/. Сборка — kadr.sh. Ниже — шапка оригинала. -->
+<!--
+  Слайд 1 в оранжевом поле — для сравнения с вариантом Б (вопрос автора 04.12: «по канону фон контрастный или нет?…
+  думаю больше про оранжевый»; канон 3.1:49 — «аккуратный контрастный фон (например, в виде градиента)»).
+  Тот же кадр, что Б (../2026-11-25-svetloe/slajd-1.html), сменено поле и что от него зависит:
+    · поле — градиент варианта А 25.11 (#ffad55 → #fd8f35 → #f97a22, 135°): base-1.png = original.png через perekras.py;
+    · стрелка — белая, как на живом слайде (на оранжевом белое видно: 2,1–2,6:1, для крупной фигуры хватает);
+    · заголовок тёмный (на оранжевом 7–8:1), подпись — тёмная полупрозрачная, плашки фич — белые без рамки;
+    · полоски внизу нет: всё поле уже цвета иконки.
+  Снимок — kadr.sh (Chrome for Testing, 1280×800).
+-->
+<style>
+  html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; }
+  body { position: relative;
+         background: url(../2026-12-04-oranzhevyj/base-1.png) no-repeat 0 0 / 1280px 800px,
+                     linear-gradient(135deg, #ffad55 0%, #fd8f35 55%, #f97a22 100%);
+         font-family: -apple-system, "SF Pro Display", "Helvetica Neue", Arial, sans-serif; }
+  svg.arrow { position: absolute; left: 0; top: 0; width: 1280px; height: 800px; }
+  .patch { position: absolute; left: 888px; top: 604px; width: 276px; height: 26px; background: #fff; }
+  .pageno { position: absolute; left: 888px; top: 604px; width: 276px; height: 26px; display: flex;
+            align-items: center; justify-content: center; font-size: 12px; color: #555; letter-spacing: .2px; }
+  h1 { position: absolute; left: 76px; top: 628px; margin: 0; color: #1d1a17; font-size: 66px; font-weight: 800;
+       letter-spacing: -1.4px; line-height: 1; }
+  .row { position: absolute; left: 78px; top: 712px; display: flex; align-items: center; gap: 30px; }
+  .sub { color: rgba(29, 26, 23, .78); font-size: 44px; font-weight: 600; letter-spacing: -.6px; white-space: nowrap; }
+  .chips { display: flex; gap: 14px; }
+  .chip { display: flex; align-items: center; gap: 10px; height: 46px; padding: 0 18px 0 13px; background: #fff;
+          border-radius: 14px; box-sizing: border-box;
+          box-shadow: 0 10px 26px rgba(110, 45, 0, .22), 0 2px 6px rgba(110, 45, 0, .14);
+          font-size: 22px; font-weight: 700; color: #1d1a17; letter-spacing: -.2px; white-space: nowrap; }
+  .chip svg { width: 23px; height: 23px; flex: 0 0 23px; }
+</style>
+<body>
+<svg class="arrow" viewBox="0 0 1280 800">
+  <polygon fill="#fff" stroke="#fff" stroke-width="1.6" stroke-linejoin="round" points="
+    556,233 558,240 561,246 564,252 567,258 570,264 573,270 578,276 582,282 587,288 591,294 597,300 603,306 610,312
+    618,318 626,324 628,326 636,330 644,335 652,338 660,341 668,344 676,347 684,349 692,350 700,351 708,352 716,353
+    724,354 732,354 740,354 748,353 752,353 752,328 803,367 752,408 752,383 748,383 740,383 732,383 724,382 716,381
+    708,380 700,378 692,376 684,374 676,372 668,369 660,365 652,362 644,357 636,353 628,347 620,341 602,325 597,319
+    592,313 587,307 583,301 579,295 575,289 572,283 569,277 566,271 563,265 561,259 559,253 557,247 556,241 555,234"/>
+</svg>
+<div class="patch"></div>
+<div class="pageno">1 / 2</div>
+<h1>Export ChatGPT to PDF</h1>
+<div class="row">
+  <div class="sub">in one click</div>
+  <div class="chips">
+    <div class="chip"><svg viewBox="0 0 24 24"><defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f26a3d"/><stop offset="1" stop-color="#e23b2a"/></linearGradient></defs><circle cx="12" cy="12" r="11" fill="url(#g)"/><path d="M6.8 12.4l3.4 3.4 7-7.2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No sign-up</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="url(#g)"/><path d="M6.8 12.4l3.4 3.4 7-7.2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No daily limit</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="url(#g)"/><path d="M6.8 12.4l3.4 3.4 7-7.2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>No watermark</div>
+    <div class="chip"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="11" fill="url(#g)"/><path d="M6.8 12.4l3.4 3.4 7-7.2" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Also to Word</div>
+  </div>
+</div>

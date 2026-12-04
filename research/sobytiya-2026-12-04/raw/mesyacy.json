@@ -1,0 +1,518 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "yearMonth"
+  },
+  {
+   "name": "eventName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1620"
+    },
+    {
+     "value": "363"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1471"
+    },
+    {
+     "value": "378"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1273"
+    },
+    {
+     "value": "255"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1001"
+    },
+    {
+     "value": "271"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "384"
+    },
+    {
+     "value": "384"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "335"
+    },
+    {
+     "value": "335"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "303"
+    },
+    {
+     "value": "303"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "226"
+    },
+    {
+     "value": "226"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "150"
+    },
+    {
+     "value": "78"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "123"
+    },
+    {
+     "value": "89"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "122"
+    },
+    {
+     "value": "74"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "104"
+    },
+    {
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "86"
+    },
+    {
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "83"
+    },
+    {
+     "value": "38"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "80"
+    },
+    {
+     "value": "41"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202610"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "67"
+    },
+    {
+     "value": "34"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "61"
+    },
+    {
+     "value": "50"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "53"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202611"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "51"
+    },
+    {
+     "value": "34"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202609"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202608"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "39"
+    },
+    {
+     "value": "25"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "first_visit"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "202612"
+    },
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  }
+ ],
+ "rowCount": 25,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "yearMonth"
+   },
+   {
+    "name": "eventName"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_completed",
+      "export_failed",
+      "export_selected_used",
+      "export_partial",
+      "wp_export_click",
+      "first_visit"
+     ]
+    }
+   }
+  }
+ }
+}

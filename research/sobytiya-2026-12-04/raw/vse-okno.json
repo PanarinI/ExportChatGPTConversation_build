@@ -1,0 +1,121 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "eventName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "export_completed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5469"
+    },
+    {
+     "value": "1028"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "wp_export_click"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "472"
+    },
+    {
+     "value": "291"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "export_failed"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "277"
+    },
+    {
+     "value": "119"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "export_selected_used"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "244"
+    },
+    {
+     "value": "106"
+    }
+   ]
+  }
+ ],
+ "rowCount": 4,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "eventName"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_completed",
+      "export_failed",
+      "export_selected_used",
+      "export_partial",
+      "wp_export_click"
+     ]
+    }
+   }
+  }
+ }
+}

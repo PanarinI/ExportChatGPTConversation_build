@@ -1,0 +1,7654 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  },
+  {
+   "name": "eventName"
+  },
+  {
+   "name": "pagePath"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "40"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "39"
+    },
+    {
+     "value": "39"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261017"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "28"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261127"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "26"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261111"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "24"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261026"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "23"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261019"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "21"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261116"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260914"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260923"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261022"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261026"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261107"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "19"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260923"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261013"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261019"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261022"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261111"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260917"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261114"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261117"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260904"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260920"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261013"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261023"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261023"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261107"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261116"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261128"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260821"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260914"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260920"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260925"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261018"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261021"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261021"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261108"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261117"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261117"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260916"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260924"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260925"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261012"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261024"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261102"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261108"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261120"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261122"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261126"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261127"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261201"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "14"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260809"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260821"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260904"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260914"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260915"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260916"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260922"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261017"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261024"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261027"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261031"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261102"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261105"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261109"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261110"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261110"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261115"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261120"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261124"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261126"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261128"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "13"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260805"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260818"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260818"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260917"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260918"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260922"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261012"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261016"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261016"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261029"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261109"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261114"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261121"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261122"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261124"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261125"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261127"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260809"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260813"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260825"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260825"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260913"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260915"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260918"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260921"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260923"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260926"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260927"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260927"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261014"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261015"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261018"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261103"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261105"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261112"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261114"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261115"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261118"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261118"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261121"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261125"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261130"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260803"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260803"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260805"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260807"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260807"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260813"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260822"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260826"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260827"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260831"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260905"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260905"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260906"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260912"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260913"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260917"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260921"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260924"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261014"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261015"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261020"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261020"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261029"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261031"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261103"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261104"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261130"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261201"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "10"
+    },
+    {
+     "value": "10"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260804"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260804"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260815"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260817"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260822"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260826"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260831"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260903"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260903"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260906"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260908"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260926"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261027"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261030"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261030"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261101"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261104"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261112"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261201"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261202"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261202"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "9"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260810"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260817"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260904"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260907"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260908"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260920"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261013"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261025"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261025"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261101"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261108"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261116"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261119"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261119"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261121"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261123"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261123"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261129"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261129"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "8"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260806"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260810"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260811"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260811"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260815"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260824"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260824"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260827"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260828"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260828"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260829"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260830"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260830"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260831"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260907"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260910"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260912"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261017"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261113"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    },
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260806"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260812"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260812"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260829"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260901"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260908"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260909"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260909"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260910"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261028"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261107"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261109"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261113"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "6"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261120"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "6"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260802"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260802"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260808"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260808"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260828"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260901"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260911"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260911"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260913"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260916"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260927"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261026"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261028"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261031"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261119"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261128"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "5"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260810"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260814"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260814"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260819"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260819"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260820"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260822"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260823"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260823"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260826"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260827"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260909"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260915"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260918"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260919"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260919"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260925"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261018"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261019"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261022"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261106"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261106"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    },
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260815"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260818"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260820"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260830"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260903"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260905"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260907"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260912"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260922"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260924"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261012"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261016"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261020"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261024"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261103"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261104"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261110"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261122"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261126"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261129"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    },
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260801"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260801"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260802"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260803"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260804"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260805"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260809"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260819"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260821"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260902"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260902"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260906"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260921"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260926"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261014"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261021"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261023"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261029"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261102"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261105"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261111"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261112"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261113"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261125"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261130"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261202"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260801"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260806"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260807"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260807"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260807"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260811"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260813"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260814"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260816"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260817"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260823"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260825"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260829"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260901"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261015"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261025"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261028"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261030"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261115"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261118"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261123"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261124"
+    },
+    {
+     "value": "wp_export_click"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261203"
+    },
+    {
+     "value": "first_visit"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261203"
+    },
+    {
+     "value": "page_view"
+    },
+    {
+     "value": "/ExportChatGPTConversation/"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 363,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport"
+}

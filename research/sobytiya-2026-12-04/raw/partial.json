@@ -1,0 +1,74 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "customEvent:choice"
+  },
+  {
+   "name": "customEvent:mode"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "customEvent:found",
+   "type": "TYPE_STANDARD"
+  },
+  {
+   "name": "customEvent:read",
+   "type": "TYPE_STANDARD"
+  }
+ ],
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-11-13",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "customEvent:choice"
+   },
+   {
+    "name": "customEvent:mode"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "eventCount"
+   },
+   {
+    "name": "totalUsers"
+   },
+   {
+    "name": "customEvent:found"
+   },
+   {
+    "name": "customEvent:read"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_partial"
+     ]
+    }
+   }
+  }
+ }
+}

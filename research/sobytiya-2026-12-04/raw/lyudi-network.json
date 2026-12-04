@@ -1,0 +1,147 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "customEvent:reason"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "network"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "85"
+    },
+    {
+     "value": "186"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "http_400"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "49"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "http_500"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "15"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "too_large"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "9"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "http_403"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    },
+    {
+     "value": "5"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "client"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    },
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 6,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport",
+ "_zapros": {
+  "dateRanges": [
+   {
+    "startDate": "2026-08-01",
+    "endDate": "2026-12-02"
+   }
+  ],
+  "dimensions": [
+   {
+    "name": "customEvent:reason"
+   }
+  ],
+  "metrics": [
+   {
+    "name": "totalUsers"
+   },
+   {
+    "name": "eventCount"
+   }
+  ],
+  "limit": 100000,
+  "dimensionFilter": {
+   "filter": {
+    "fieldName": "eventName",
+    "inListFilter": {
+     "values": [
+      "export_failed"
+     ]
+    }
+   }
+  }
+ }
+}
