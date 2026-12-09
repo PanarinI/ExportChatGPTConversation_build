@@ -1,0 +1,1510 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "date"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  },
+  {
+   "name": "totalUsers",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "20261022"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "190"
+    },
+    {
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261115"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "110"
+    },
+    {
+     "value": "27"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261116"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "93"
+    },
+    {
+     "value": "28"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261008"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "89"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261120"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "83"
+    },
+    {
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261021"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "78"
+    },
+    {
+     "value": "23"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261013"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "77"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260908"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "76"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261123"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "76"
+    },
+    {
+     "value": "31"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261019"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "75"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261208"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "73"
+    },
+    {
+     "value": "30"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261003"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "71"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261002"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "69"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261130"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "69"
+    },
+    {
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260914"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "66"
+    },
+    {
+     "value": "23"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261124"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "66"
+    },
+    {
+     "value": "29"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261006"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "65"
+    },
+    {
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261015"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "64"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261018"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "64"
+    },
+    {
+     "value": "25"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261111"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "64"
+    },
+    {
+     "value": "23"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260928"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "63"
+    },
+    {
+     "value": "32"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261201"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "61"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261109"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "60"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261005"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "59"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261025"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "59"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261114"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "58"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261016"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "56"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261007"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "53"
+    },
+    {
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260916"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "52"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261110"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "52"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260918"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "49"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261108"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "49"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261101"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "48"
+    },
+    {
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261125"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "47"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261128"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "47"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261207"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "47"
+    },
+    {
+     "value": "30"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261001"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "46"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261117"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "45"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261105"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "44"
+    },
+    {
+     "value": "25"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261122"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "44"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260927"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "23"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261004"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261031"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261119"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261202"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "43"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260917"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260922"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260929"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261129"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261203"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261205"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "42"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261112"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261121"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "22"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261204"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "41"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261014"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "40"
+    },
+    {
+     "value": "25"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261107"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "40"
+    },
+    {
+     "value": "24"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260909"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "38"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260920"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "38"
+    },
+    {
+     "value": "21"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261029"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "37"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260910"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "35"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261026"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "35"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261118"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "35"
+    },
+    {
+     "value": "26"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261206"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "35"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260901"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "34"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260912"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "34"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260926"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "34"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261010"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "34"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260902"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "32"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261012"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "32"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261104"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "32"
+    },
+    {
+     "value": "19"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261126"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "32"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261017"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "31"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260923"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "30"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261020"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261024"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261027"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "18"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261028"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "20"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261030"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "29"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261103"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "26"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260915"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "25"
+    },
+    {
+     "value": "17"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261127"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "25"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260905"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "24"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261009"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "23"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260903"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260906"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260930"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261011"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261106"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "22"
+    },
+    {
+     "value": "14"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260907"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "21"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260919"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "21"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261102"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "21"
+    },
+    {
+     "value": "16"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260911"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261023"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "20"
+    },
+    {
+     "value": "15"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260904"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "18"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260913"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "17"
+    },
+    {
+     "value": "12"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260921"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20261113"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "16"
+    },
+    {
+     "value": "13"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260924"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "12"
+    },
+    {
+     "value": "11"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "20260925"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "11"
+    },
+    {
+     "value": "8"
+    }
+   ]
+  }
+ ],
+ "rowCount": 99,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport"
+}

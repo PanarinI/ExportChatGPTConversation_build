@@ -1,0 +1,63 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "sessionMedium"
+  },
+  {
+   "name": "sessionCampaignName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.ru"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "63"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "alice.yandex.ru"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 2,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport"
+}

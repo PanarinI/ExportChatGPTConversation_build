@@ -1,0 +1,153 @@
+{
+ "dimensionHeaders": [
+  {
+   "name": "sessionSource"
+  },
+  {
+   "name": "sessionMedium"
+  },
+  {
+   "name": "sessionCampaignName"
+  }
+ ],
+ "metricHeaders": [
+  {
+   "name": "eventCount",
+   "type": "TYPE_INTEGER"
+  }
+ ],
+ "rows": [
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.ru"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "224"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.kz"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "7"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex"
+    },
+    {
+     "value": "cpc"
+    },
+    {
+     "value": "710778939"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "4"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.by"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.com.tr"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "3"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex"
+    },
+    {
+     "value": "organic"
+    },
+    {
+     "value": "(organic)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "2"
+    }
+   ]
+  },
+  {
+   "dimensionValues": [
+    {
+     "value": "yandex.uz"
+    },
+    {
+     "value": "referral"
+    },
+    {
+     "value": "(referral)"
+    }
+   ],
+   "metricValues": [
+    {
+     "value": "1"
+    }
+   ]
+  }
+ ],
+ "rowCount": 7,
+ "metadata": {
+  "currencyCode": "USD",
+  "timeZone": "America/Los_Angeles"
+ },
+ "kind": "analyticsData#runReport"
+}
