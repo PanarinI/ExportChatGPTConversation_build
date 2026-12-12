@@ -617,6 +617,8 @@ gptpdfChatGPT.init = function() {
     }
 
     function gptpdfCloseDropdown() {
+        // A refusal starts the pause anew (the face may have waited here since yesterday).
+        if(gptpdfRateUsMode) chrome.storage.local.set({ gptpdf_rate_at: Date.now() });
         gptpdfDropdownOpen = false;
         document.getElementById('gptpdf-rateus-dropdown').style.display = 'none';
         // revert button to Export immediately (per spec: outside click → back to Export)
@@ -626,14 +628,27 @@ gptpdfChatGPT.init = function() {
     // Hook into saveBlob — fires on every successful export
     // Rate Us appears from the 2nd successful export onward (not the 1st),
     // and only until the user has rated. Count exports in storage.
+    // Pace (1.3.3): after an ask — not again that day, then every other export; after
+    // three asks with no answer — once a week. It never stops for good: only a star does.
     // Also honor the legacy 'pcr_rated' key — users who rated on a pre-rename
     // build keep it in storage (survives CWS auto-update) and must NOT be re-asked.
     function gptpdfCountExport() {
-        chrome.storage.local.get(['gptpdf_rated', 'gptpdf_export_count', 'pcr_rated'], function(r) {
+        chrome.storage.local.get(['gptpdf_rated', 'gptpdf_export_count', 'pcr_rated',
+            'gptpdf_rate_asks', 'gptpdf_rate_since', 'gptpdf_rate_at'], function(r) {
             if(r.gptpdf_rated || r.pcr_rated) return;
+            const HOUR = 3600e3;
             const count = (r.gptpdf_export_count || 0) + 1;
-            chrome.storage.local.set({ gptpdf_export_count: count });
-            if(count >= 2) gptpdfShowRateUs();
+            // No 'asks' on record but two exports done = asked by a build before 1.3.3.
+            let asks = r.gptpdf_rate_asks !== undefined ? r.gptpdf_rate_asks : (count > 2 ? 1 : 0);
+            let since = (r.gptpdf_rate_since || 0) + 1;
+            let at = r.gptpdf_rate_at || 0;
+            // A few hours short of a day and of a week: the next one may start earlier.
+            const pause = asks < 3 ? 18 * HOUR : 7 * 24 * HOUR - 6 * HOUR;
+            const due = count >= 2 && (!asks || (since >= 2 && Date.now() - at >= pause));
+            if(due) { asks++; since = 0; at = Date.now(); }
+            chrome.storage.local.set({ gptpdf_export_count: count, gptpdf_rate_asks: asks,
+                gptpdf_rate_since: since, gptpdf_rate_at: at });
+            if(due) gptpdfShowRateUs();
         });
     }
     const _gptpdfOrigSaveBlob = gptpdfChatGPT.saveBlob;
@@ -662,7 +677,7 @@ gptpdfChatGPT.init = function() {
         });
     });
 
-    // "Not now" → same as clicking outside (hide until the next export), but visible.
+    // "Not now" → same as clicking outside (hide until the next ask), but visible.
     // The ask still comes back — a dismiss is a delay, not a refusal, and the user can now see
     // that the way out exists instead of having to guess it.
     const gptpdfLater = document.getElementById('gptpdf-rateus-later');

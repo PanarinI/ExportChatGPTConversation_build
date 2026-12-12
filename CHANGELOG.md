@@ -5,6 +5,12 @@ follows [Keep a Changelog](https://keepachangelog.com/); dates are YYYY-MM-DD.
 Entries for 1.1.1 and earlier were reconstructed after the fact from git
 history and working notes.
 
+## [1.3.3] — 2026-12-11 — not published yet
+### Changed
+- **"Rate us" asks less often.** After an ask it waits until the next day and
+  comes at every other export; after three asks with no answer, once a week.
+  Before, it took the Export button after every export until a star was given.
+
 ## [1.3.2] — 2026-11-24
 ### Changed
 - **A new, shorter store description in all 51 languages.** It says what the
